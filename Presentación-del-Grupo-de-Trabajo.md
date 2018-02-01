@@ -1,7 +1,8 @@
 # Integrantes
 ## Alejandro Torres Novoa
+![](https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/fa/faa25a4e49c6fef85f090871080d202fa94d16b3_full.jpg)
 
-Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Entre los lenguajes de programación practicados por el estudiante se encuentran C++, Java, Latex,_`**![Jhony](https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/fa/faa25a4e49c6fef85f090871080d202fa94d16b3_full.jpg)**`_ Python y SQL. Los intereses personales de Alejandro son el deporte, las películas y pasar el tiempo con sus amigos.
+Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Entre los lenguajes de programación practicados por el estudiante se encuentran C++, Java, Latex, Python y SQL. Los intereses personales de Alejandro son el deporte, las películas y pasar el tiempo con sus amigos.
 
 ## Nicolás Méndez González  
 

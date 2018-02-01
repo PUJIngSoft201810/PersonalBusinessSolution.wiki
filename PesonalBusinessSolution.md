@@ -9,7 +9,7 @@ PersonalBusinessSolution es un proyecto que busca promover, fomentar y dar sopor
 - Notificaciones via correo electronico.
 - Integración con el servicio de préstamo de libros de la Universidad.
 - Sistema de registro de personas dentro de la biblioteca.
-##Integrantes
+## Integrantes
 - Andres Felipe Rodriguez Ortega
 - Juan David Rodriguez Arevalo
 - Nicolas Mendez Gonzalez

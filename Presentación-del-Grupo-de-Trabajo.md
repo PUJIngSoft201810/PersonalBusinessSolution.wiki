@@ -14,3 +14,7 @@ Estudiante de pre-grado cursando séptimo semestre de la carrera de Ingeniería 
 
 Estudiante de pre-grado cursando séptimo semestre de la carrera de Ingeniería de Sistemas y computación, de la pontificia universidad Javeriana. Posee conocimiento en lenguajes de programación como Python, Java, C++. Ademas tiene gusto por el futbol y la fotografia.
 
+## Andres Rodriguez Ortega
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t1.0-9/10407069_10204497681736215_6856028439340563062_n.jpg?oh=aa93310af5c7e300c8b3ce74f312ea3a&oe=5ADA11EB)
+
+Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Entre los lenguajes de programación dominados por el estudiante se encuentran C++, C, Java, Python, Html, Php. Los intereses personales de Andres son el anime, los videojuegos y pasar el tiempo con su sobrina.

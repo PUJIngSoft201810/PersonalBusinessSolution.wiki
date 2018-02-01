@@ -5,7 +5,7 @@
 Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Entre los lenguajes de programación practicados por el estudiante se encuentran C++, Java, Latex, Python y SQL. Los intereses personales de Alejandro son el deporte, las películas y pasar el tiempo con sus amigos.
 
 ## Nicolás Méndez González  
-![](https://www.facebook.com/photo.php?fbid=1101939786506578&set=pb.100000717010593.-2207520000.1517528824.&type=3&theater)
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t1.0-9/10271638_1101939786506578_3904694351656004261_n.jpg?oh=8fb1b2f4fedd4d51d69010a62feaae42&oe=5AE06917)
 
 Estudiante de pre-grado cursando séptimo semestre de la carrera de Ingeniería de Sistemas y computación, de la pontificia universidad Javeriana. Posee conocimiento en lenguajes de programación como Java, C++, Python. Adicional mente tiene gusto por el ciclismo
 

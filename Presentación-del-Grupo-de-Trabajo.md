@@ -1,6 +1,6 @@
 # Integrantes
 ## Alejandro Torres Novoa
-![](https://avatars2.githubusercontent.com/u/11368477?s=400&u=03399cfece8158fec1bc90dc11a16e6589210b73&v=4)
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t1.0-9/14690983_1209793455730267_4435697378504016375_n.jpg?oh=57ab7b0636a32b73557868f5d865987f&oe=5AD82767)
 
 Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Entre los lenguajes de programación practicados por el estudiante se encuentran C++, Java, Latex, Python y SQL. Los intereses personales de Alejandro son el deporte, las películas y pasar el tiempo con sus amigos.
 

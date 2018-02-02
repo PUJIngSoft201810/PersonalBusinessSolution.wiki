@@ -10,7 +10,8 @@ Estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Univ
 Estudiante de pre-grado cursando séptimo semestre de la carrera de Ingeniería de Sistemas y computación, de la pontificia universidad Javeriana. Posee conocimiento en lenguajes de programación como Java, C++, Python. Adicional mente tiene gusto por el ciclismo
 
 ## Juan David Rodriguez Arevalo
-![](https://scontent-bog1-1.xx.fbcdn.net/v/t1.0-9/17022409_10212479986861142_3450325540549644676_n.jpg?oh=906cf53805b6e3d99bdd1a923960c47d&oe=5B1B9D9E)
+![](https://scontent-bog1-1.xx.fbcdn.net/v/t1.09/fr/cp0/e15/q65/27541018_10215654909032212_8769746426831579910_n.jpg?
+efg=eyJpIjoidCJ9&oh=a5b22b567e6ff6f4274e076cb27fedf5&oe=5AE95464) 
 
 Estudiante de pre-grado cursando séptimo semestre de la carrera de Ingeniería de Sistemas y computación, de la pontificia universidad Javeriana. Posee conocimiento en lenguajes de programación como Python, Java, C++. Ademas tiene gusto por el futbol y la fotografia.
 

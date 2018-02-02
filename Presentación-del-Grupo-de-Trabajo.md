@@ -12,7 +12,7 @@ Estudiante de pre-grado cursando séptimo semestre de la carrera de Ingeniería 
 ## Juan David Rodriguez Arevalo
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t1.0-9/fr/cp0/e15/q65/27541018_10215654909032212_8769746426831579910_n.jpg?efg=eyJpIjoidCJ9&oh=a5b22b567e6ff6f4274e076cb27fedf5&oe=5AE95464)
 
-Estudiante de pre-grado cursando séptimo semestre de la carrera de Ingeniería de Sistemas y computación, de la pontificia universidad Javeriana. Posee conocimiento en lenguajes de programación como Python, Java, C++. Ademas tiene gusto por el futbol y la fotografia.
+Estudiante de pre-grado cursando séptimo semestre de la carrera de Ingeniería de Sistemas y computación, de la pontificia universidad Javeriana. Posee conocimiento en lenguajes de programación como Python, Java, C++, R, Android studio. Ademas tiene gusto por la programación competitiva, el futbol y la fotografia.
 
 ## Andres Rodriguez Ortega
 ![](https://scontent-bog1-1.xx.fbcdn.net/v/t1.0-9/10407069_10204497681736215_6856028439340563062_n.jpg?oh=aa93310af5c7e300c8b3ce74f312ea3a&oe=5ADA11EB)

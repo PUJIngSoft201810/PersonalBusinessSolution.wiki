@@ -1,0 +1,23 @@
+# Historias de Usuario
+- Yo como usuario, quiero saber la disponibilidad de las salas disponibles dentro de la biblioteca.
+- Yo como usuario, quiero solicitar la reserva de una sala de la biblioteca sin tener que estar presente en la misma.
+- Yo como usuario, quiero saber la disponibilidad de computadores portátiles dentro de la bilbioteca.
+- Yo como usuario, quiero conocer la disponibilidad de las consolas de videojuegos sin tener que estar presente en la biblioteca.
+- Yo como usuario, quiero solicitar el uso de consolas de videojuegos sin tener que estar presente en la biblioteca.
+- Yo como usuario, quiero conocer la disponibilidad de los televisores sin tener que estar presente en la biblioteca.
+- Yo como usuario, quiero conocer la ubicación de un libro dentro de las instalaciones y la disponibilidad de este.
+- Yo como usuario, quiero renovar el préstamo de un libro sin tener que estar personalmente en las instalaciones o sin acceder al portal web de la biblioteca.
+- Yo como usuario, quiero conocer el cronograma de películas en las salas de proyección.
+- Yo como funcionario, quiero promover nuevos contenidos como libros, películas, o ensayos dentro de la aplicación.
+- Yo como desarrollador, quiero simular el comportamiento de las principales tareas asociadas a los servicios prestados por la biblioteca.
+- Yo como usuario, quiero conocer reglas, horarios, y disponibilidad de los recursos no específicos dentro de la aplicación. 
+- Yo como usuario, quiero acceder a contenidos Online desde la aplicación.
+- Yo como funcionario, quiero publicar contenidos Online en la aplicación.
+- Yo como desarrollador, quiero conocer posibles APIs dispuestos para los servicios prestados por la Biblioteca.
+- Yo como usuario, quiero asociar mi cuenta a un correo personal o institucional.
+- Yo como usuario, quiero tener notificaciones sobre recursos solicitados en mi aplicación.
+- Yo como usuario, quiero saber la población de la biblioteca en tiempo real.
+- Yo como administrador, quiero agregar una nueva sala de estudio, para que aparezca en la aplicación, dentro de los recursos existentes.
+- Yo como funcionario, quiero agregar nuevos libros a la lista de libros, en caso de que así sea.
+- Yo como administrador, quiero eliminar salas del sistema, para actualizar los recursos disponibles en la biblioteca.
+- Yo como administrador, quiero modificar el número total de computadores funcionales, para mantener consistencia entre el sistema y la realidad.
